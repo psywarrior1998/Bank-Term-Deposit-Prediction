@@ -62,12 +62,13 @@ This project follows a structured and rigorous machine learning workflow designe
 │   ├── ... (all other tuned models) ...
 │   └── elite_ensemble_model.pkl
 │
-├── .gitignore
+├── .gitignore (optional)
+├── LICENSE
 ├── README.md
 ├── requirements.txt
 └── bank_subscription_prediction.ipynb
-
-````
+```
+*(Note: `saved_graphs/` and `saved_models/` are generated locally when you execute `bank_subscription_prediction.ipynb`.)*
 
 ---
 
@@ -98,7 +99,7 @@ To replicate this project and its results, follow these steps:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YourUsername/Bank-Term-Deposit-Prediction.git](https://github.com/YourUsername/Bank-Term-Deposit-Prediction.git)
+    git clone https://github.com/psywarrior1998/Bank-Term-Deposit-Prediction.git
     cd Bank-Term-Deposit-Prediction
     ```
 
